@@ -1,0 +1,706 @@
+{
+ "series": [
+  {
+   "id": "sweet-shop",
+   "name": "Sweet Shop",
+   "box": {
+    "base": "#ff8fc1",
+    "accent": "#fff0f7",
+    "pattern": "stripes"
+   },
+   "bg": "#ffe9f3"
+  },
+  {
+   "id": "critter-club",
+   "name": "Critter Club",
+   "box": {
+    "base": "#5cc96b",
+    "accent": "#e6ffe9",
+    "pattern": "leaves"
+   },
+   "bg": "#e8fbe6"
+  },
+  {
+   "id": "space-goo",
+   "name": "Space Goo",
+   "box": {
+    "base": "#24305e",
+    "accent": "#ffe66d",
+    "pattern": "stars"
+   },
+   "bg": "#e6ecff"
+  },
+  {
+   "id": "glow-lab",
+   "name": "Glow Lab",
+   "box": {
+    "base": "#8f5cff",
+    "accent": "#e9ddff",
+    "pattern": "bubbles"
+   },
+   "bg": "#f1eaff"
+  }
+ ],
+ "squishies": [
+  {
+   "id": "sweet-gummy-cube",
+   "name": "Gummy Cube",
+   "series": "sweet-shop",
+   "tier": "common",
+   "shape": "cube",
+   "palette": {
+    "base": "hsl(350 85% 64%)",
+    "shade": "hsl(350 75% 46%)",
+    "highlight": "hsl(350 100% 88%)"
+   },
+   "face": {
+    "eyes": "dot",
+    "mouth": "smile"
+   },
+   "sound": "mid",
+   "idle": "wobble"
+  },
+  {
+   "id": "sweet-jelly-drop",
+   "name": "Jelly Drop",
+   "series": "sweet-shop",
+   "tier": "common",
+   "shape": "drop",
+   "palette": {
+    "base": "hsl(200 85% 64%)",
+    "shade": "hsl(200 75% 46%)",
+    "highlight": "hsl(200 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "open"
+   },
+   "sound": "high",
+   "idle": "bounce"
+  },
+  {
+   "id": "sweet-puddin",
+   "name": "Puddin’",
+   "series": "sweet-shop",
+   "tier": "common",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(42 85% 64%)",
+    "shade": "hsl(42 75% 46%)",
+    "highlight": "hsl(42 100% 88%)"
+   },
+   "face": {
+    "eyes": "happy",
+    "mouth": "smile"
+   },
+   "sound": "low",
+   "idle": "breathe"
+  },
+  {
+   "id": "sweet-marshmallow-moon",
+   "name": "Marshmallow Moon",
+   "series": "sweet-shop",
+   "tier": "common",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(300 85% 64%)",
+    "shade": "hsl(300 75% 46%)",
+    "highlight": "hsl(300 100% 88%)"
+   },
+   "face": {
+    "eyes": "sleepy",
+    "mouth": "o"
+   },
+   "sound": "low",
+   "idle": "sway"
+  },
+  {
+   "id": "sweet-taffy-twist",
+   "name": "Taffy Twist",
+   "series": "sweet-shop",
+   "tier": "common",
+   "shape": "drop",
+   "palette": {
+    "base": "hsl(130 85% 64%)",
+    "shade": "hsl(130 75% 46%)",
+    "highlight": "hsl(130 100% 88%)"
+   },
+   "face": {
+    "eyes": "dot",
+    "mouth": "tongue"
+   },
+   "sound": "boing",
+   "idle": "wobble"
+  },
+  {
+   "id": "sweet-candy-pearl",
+   "name": "Candy Pearl",
+   "series": "sweet-shop",
+   "tier": "shiny",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(330 85% 64%)",
+    "shade": "hsl(330 75% 46%)",
+    "highlight": "hsl(330 100% 88%)"
+   },
+   "face": {
+    "eyes": "sparkle",
+    "mouth": "smile"
+   },
+   "sound": "chime",
+   "idle": "breathe"
+  },
+  {
+   "id": "sweet-glazed-dot",
+   "name": "Glazed Dot",
+   "series": "sweet-shop",
+   "tier": "shiny",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(25 85% 64%)",
+    "shade": "hsl(25 75% 46%)",
+    "highlight": "hsl(25 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "grin"
+   },
+   "sound": "mid",
+   "idle": "bounce"
+  },
+  {
+   "id": "sweet-sprinkle-swirl",
+   "name": "Sprinkle Swirl",
+   "series": "sweet-shop",
+   "tier": "glitter",
+   "shape": "drop",
+   "palette": {
+    "base": "hsl(285 85% 64%)",
+    "shade": "hsl(285 75% 46%)",
+    "highlight": "hsl(285 100% 88%)"
+   },
+   "face": {
+    "eyes": "sparkle",
+    "mouth": "open"
+   },
+   "sound": "chime",
+   "idle": "wobble"
+  },
+  {
+   "id": "sweet-royal-gumdrop",
+   "name": "Royal Gumdrop",
+   "series": "sweet-shop",
+   "tier": "chase",
+   "shape": "drop",
+   "palette": {
+    "base": "hsl(345 95% 64%)",
+    "shade": "hsl(345 85% 46%)",
+    "highlight": "hsl(345 100% 88%)"
+   },
+   "face": {
+    "eyes": "star",
+    "mouth": "grin"
+   },
+   "sound": "chime",
+   "idle": "float"
+  },
+  {
+   "id": "critter-frog-blob",
+   "name": "Frog Blob",
+   "series": "critter-club",
+   "tier": "common",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(110 85% 64%)",
+    "shade": "hsl(110 75% 46%)",
+    "highlight": "hsl(110 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "grin"
+   },
+   "sound": "low",
+   "idle": "bounce",
+   "ears": "frog"
+  },
+  {
+   "id": "critter-sleepy-seal",
+   "name": "Sleepy Seal",
+   "series": "critter-club",
+   "tier": "common",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(210 85% 64%)",
+    "shade": "hsl(210 75% 46%)",
+    "highlight": "hsl(210 100% 88%)"
+   },
+   "face": {
+    "eyes": "sleepy",
+    "mouth": "smile"
+   },
+   "sound": "low",
+   "idle": "breathe",
+   "ears": "none"
+  },
+  {
+   "id": "critter-squishy-kitty",
+   "name": "Squishy Kitty",
+   "series": "critter-club",
+   "tier": "common",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(30 85% 64%)",
+    "shade": "hsl(30 75% 46%)",
+    "highlight": "hsl(30 100% 88%)"
+   },
+   "face": {
+    "eyes": "dot",
+    "mouth": "cat"
+   },
+   "sound": "high",
+   "idle": "sway",
+   "ears": "cat"
+  },
+  {
+   "id": "critter-puff-turtle",
+   "name": "Puff Turtle",
+   "series": "critter-club",
+   "tier": "common",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(150 85% 64%)",
+    "shade": "hsl(150 75% 46%)",
+    "highlight": "hsl(150 100% 88%)"
+   },
+   "face": {
+    "eyes": "happy",
+    "mouth": "smile"
+   },
+   "sound": "mid",
+   "idle": "breathe",
+   "ears": "round"
+  },
+  {
+   "id": "critter-wobble-pup",
+   "name": "Wobble Pup",
+   "series": "critter-club",
+   "tier": "common",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(35 85% 64%)",
+    "shade": "hsl(35 75% 46%)",
+    "highlight": "hsl(35 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "tongue"
+   },
+   "sound": "boing",
+   "idle": "wobble",
+   "ears": "pup"
+  },
+  {
+   "id": "critter-pearl-bunny",
+   "name": "Pearl Bunny",
+   "series": "critter-club",
+   "tier": "shiny",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(320 85% 64%)",
+    "shade": "hsl(320 75% 46%)",
+    "highlight": "hsl(320 100% 88%)"
+   },
+   "face": {
+    "eyes": "dot",
+    "mouth": "cat"
+   },
+   "sound": "high",
+   "idle": "bounce",
+   "ears": "bunny"
+  },
+  {
+   "id": "critter-dewdrop-duck",
+   "name": "Dewdrop Duck",
+   "series": "critter-club",
+   "tier": "shiny",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(50 85% 64%)",
+    "shade": "hsl(50 75% 46%)",
+    "highlight": "hsl(50 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "o"
+   },
+   "sound": "mid",
+   "idle": "sway",
+   "ears": "none"
+  },
+  {
+   "id": "critter-sparkle-fox",
+   "name": "Sparkle Fox",
+   "series": "critter-club",
+   "tier": "glitter",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(18 85% 64%)",
+    "shade": "hsl(18 75% 46%)",
+    "highlight": "hsl(18 100% 88%)"
+   },
+   "face": {
+    "eyes": "sparkle",
+    "mouth": "cat"
+   },
+   "sound": "chime",
+   "idle": "wobble",
+   "ears": "cat"
+  },
+  {
+   "id": "critter-moonlight-owl",
+   "name": "Moonlight Owl",
+   "series": "critter-club",
+   "tier": "chase",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(250 95% 64%)",
+    "shade": "hsl(250 85% 46%)",
+    "highlight": "hsl(250 100% 88%)"
+   },
+   "face": {
+    "eyes": "star",
+    "mouth": "o"
+   },
+   "sound": "chime",
+   "idle": "float",
+   "ears": "owl"
+  },
+  {
+   "id": "space-moon-rock",
+   "name": "Moon Rock",
+   "series": "space-goo",
+   "tier": "common",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(220 85% 64%)",
+    "shade": "hsl(220 75% 46%)",
+    "highlight": "hsl(220 100% 88%)"
+   },
+   "face": {
+    "eyes": "dot",
+    "mouth": "o"
+   },
+   "sound": "low",
+   "idle": "breathe"
+  },
+  {
+   "id": "space-comet-glob",
+   "name": "Comet Glob",
+   "series": "space-goo",
+   "tier": "common",
+   "shape": "drop",
+   "palette": {
+    "base": "hsl(190 85% 64%)",
+    "shade": "hsl(190 75% 46%)",
+    "highlight": "hsl(190 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "grin"
+   },
+   "sound": "high",
+   "idle": "bounce"
+  },
+  {
+   "id": "space-alien-gel",
+   "name": "Alien Gel",
+   "series": "space-goo",
+   "tier": "common",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(95 85% 64%)",
+    "shade": "hsl(95 75% 46%)",
+    "highlight": "hsl(95 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "smile"
+   },
+   "sound": "bubbly",
+   "idle": "wobble",
+   "ears": "antenna"
+  },
+  {
+   "id": "space-saturn-squish",
+   "name": "Saturn Squish",
+   "series": "space-goo",
+   "tier": "common",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(40 85% 64%)",
+    "shade": "hsl(40 75% 46%)",
+    "highlight": "hsl(40 100% 88%)"
+   },
+   "face": {
+    "eyes": "happy",
+    "mouth": "smile"
+   },
+   "sound": "mid",
+   "idle": "sway"
+  },
+  {
+   "id": "space-star-blob",
+   "name": "Star Blob",
+   "series": "space-goo",
+   "tier": "common",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(55 85% 64%)",
+    "shade": "hsl(55 75% 46%)",
+    "highlight": "hsl(55 100% 88%)"
+   },
+   "face": {
+    "eyes": "sparkle",
+    "mouth": "open"
+   },
+   "sound": "chime",
+   "idle": "bounce"
+  },
+  {
+   "id": "space-nebula-bean",
+   "name": "Nebula Bean",
+   "series": "space-goo",
+   "tier": "shiny",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(275 85% 64%)",
+    "shade": "hsl(275 75% 46%)",
+    "highlight": "hsl(275 100% 88%)"
+   },
+   "face": {
+    "eyes": "sleepy",
+    "mouth": "smile"
+   },
+   "sound": "bubbly",
+   "idle": "float"
+  },
+  {
+   "id": "space-rocket-jelly",
+   "name": "Rocket Jelly",
+   "series": "space-goo",
+   "tier": "shiny",
+   "shape": "drop",
+   "palette": {
+    "base": "hsl(5 85% 64%)",
+    "shade": "hsl(5 75% 46%)",
+    "highlight": "hsl(5 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "open"
+   },
+   "sound": "boing",
+   "idle": "bounce"
+  },
+  {
+   "id": "space-galaxy-goo",
+   "name": "Galaxy Goo",
+   "series": "space-goo",
+   "tier": "glitter",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(255 85% 64%)",
+    "shade": "hsl(255 75% 46%)",
+    "highlight": "hsl(255 100% 88%)"
+   },
+   "face": {
+    "eyes": "sparkle",
+    "mouth": "grin"
+   },
+   "sound": "chime",
+   "idle": "wobble"
+  },
+  {
+   "id": "space-cosmic-king",
+   "name": "Cosmic King",
+   "series": "space-goo",
+   "tier": "chase",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(180 95% 64%)",
+    "shade": "hsl(180 85% 46%)",
+    "highlight": "hsl(180 100% 88%)"
+   },
+   "face": {
+    "eyes": "star",
+    "mouth": "grin"
+   },
+   "sound": "chime",
+   "idle": "float",
+   "ears": "antenna"
+  },
+  {
+   "id": "glow-neon-orb",
+   "name": "Neon Orb",
+   "series": "glow-lab",
+   "tier": "common",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(160 85% 64%)",
+    "shade": "hsl(160 75% 46%)",
+    "highlight": "hsl(160 100% 88%)"
+   },
+   "face": {
+    "eyes": "dot",
+    "mouth": "smile"
+   },
+   "sound": "bubbly",
+   "idle": "breathe"
+  },
+  {
+   "id": "glow-lava-glob",
+   "name": "Lava Glob",
+   "series": "glow-lab",
+   "tier": "common",
+   "shape": "drop",
+   "palette": {
+    "base": "hsl(15 85% 64%)",
+    "shade": "hsl(15 75% 46%)",
+    "highlight": "hsl(15 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "open"
+   },
+   "sound": "low",
+   "idle": "wobble"
+  },
+  {
+   "id": "glow-bubble-brain",
+   "name": "Bubble Brain",
+   "series": "glow-lab",
+   "tier": "common",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(310 85% 64%)",
+    "shade": "hsl(310 75% 46%)",
+    "highlight": "hsl(310 100% 88%)"
+   },
+   "face": {
+    "eyes": "happy",
+    "mouth": "o"
+   },
+   "sound": "bubbly",
+   "idle": "bounce"
+  },
+  {
+   "id": "glow-plasma-pal",
+   "name": "Plasma Pal",
+   "series": "glow-lab",
+   "tier": "common",
+   "shape": "critter",
+   "palette": {
+    "base": "hsl(195 85% 64%)",
+    "shade": "hsl(195 75% 46%)",
+    "highlight": "hsl(195 100% 88%)"
+   },
+   "face": {
+    "eyes": "big",
+    "mouth": "grin"
+   },
+   "sound": "high",
+   "idle": "sway",
+   "ears": "antenna"
+  },
+  {
+   "id": "glow-fizz-cube",
+   "name": "Fizz Cube",
+   "series": "glow-lab",
+   "tier": "common",
+   "shape": "cube",
+   "palette": {
+    "base": "hsl(75 85% 64%)",
+    "shade": "hsl(75 75% 46%)",
+    "highlight": "hsl(75 100% 88%)"
+   },
+   "face": {
+    "eyes": "dot",
+    "mouth": "tongue"
+   },
+   "sound": "bubbly",
+   "idle": "wobble"
+  },
+  {
+   "id": "glow-volt-drop",
+   "name": "Volt Drop",
+   "series": "glow-lab",
+   "tier": "shiny",
+   "shape": "drop",
+   "palette": {
+    "base": "hsl(58 85% 64%)",
+    "shade": "hsl(58 75% 46%)",
+    "highlight": "hsl(58 100% 88%)"
+   },
+   "face": {
+    "eyes": "sparkle",
+    "mouth": "grin"
+   },
+   "sound": "high",
+   "idle": "bounce"
+  },
+  {
+   "id": "glow-prism-puff",
+   "name": "Prism Puff",
+   "series": "glow-lab",
+   "tier": "shiny",
+   "shape": "sphere",
+   "palette": {
+    "base": "hsl(185 85% 64%)",
+    "shade": "hsl(185 75% 46%)",
+    "highlight": "hsl(185 100% 88%)"
+   },
+   "face": {
+    "eyes": "happy",
+    "mouth": "smile"
+   },
+   "sound": "chime",
+   "idle": "breathe"
+  },
+  {
+   "id": "glow-spark-potion",
+   "name": "Spark Potion",
+   "series": "glow-lab",
+   "tier": "glitter",
+   "shape": "drop",
+   "palette": {
+    "base": "hsl(290 85% 64%)",
+    "shade": "hsl(290 75% 46%)",
+    "highlight": "hsl(290 100% 88%)"
+   },
+   "face": {
+    "eyes": "sparkle",
+    "mouth": "open"
+   },
+   "sound": "chime",
+   "idle": "float"
+  },
+  {
+   "id": "glow-atomic-ace",
+   "name": "Atomic Ace",
+   "series": "glow-lab",
+   "tier": "chase",
+   "shape": "cube",
+   "palette": {
+    "base": "hsl(135 95% 64%)",
+    "shade": "hsl(135 85% 46%)",
+    "highlight": "hsl(135 100% 88%)"
+   },
+   "face": {
+    "eyes": "star",
+    "mouth": "grin"
+   },
+   "sound": "chime",
+   "idle": "float"
+  }
+ ]
+}
